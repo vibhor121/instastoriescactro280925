@@ -1,0 +1,187 @@
+[
+  {
+    "id": 1,
+    "username": "john_doe",
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face",
+    "stories": [
+      {
+        "id": 101,
+        "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=700&fit=crop&crop=center",
+        "timestamp": "2h"
+      },
+      {
+        "id": 102,
+        "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=700&fit=crop&crop=center",
+        "timestamp": "4h"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "username": "sarah_wilson",
+    "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
+    "stories": [
+      {
+        "id": 201,
+        "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=700&fit=crop",
+        "timestamp": "1h"
+      },
+      {
+        "id": 202,
+        "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=700&fit=crop",
+        "timestamp": "3h"
+      },
+      {
+        "id": 203,
+        "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=700&fit=crop",
+        "timestamp": "5h"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "username": "mike_chen",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+    "stories": [
+      {
+        "id": 301,
+        "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=700&fit=crop",
+        "timestamp": "30m"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "username": "emma_davis",
+    "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
+    "stories": [
+      {
+        "id": 401,
+        "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=700&fit=crop",
+        "timestamp": "6h"
+      },
+      {
+        "id": 402,
+        "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=700&fit=crop",
+        "timestamp": "8h"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "username": "alex_johnson",
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&crop=face",
+    "stories": [
+      {
+        "id": 501,
+        "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=700&fit=crop",
+        "timestamp": "12h"
+      },
+      {
+        "id": 502,
+        "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=700&fit=crop",
+        "timestamp": "15h"
+      },
+      {
+        "id": 503,
+        "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=700&fit=crop",
+        "timestamp": "18h"
+      }
+      ]
+    },
+    {
+      "id": 6,
+      "username": "david_kumar",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+      "stories": [
+        {
+          "id": 601,
+          "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=700&fit=crop",
+          "timestamp": "1h"
+        },
+        {
+          "id": 602,
+          "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=700&fit=crop",
+          "timestamp": "3h"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "username": "lisa_chen",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
+      "stories": [
+        {
+          "id": 701,
+          "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=700&fit=crop",
+          "timestamp": "2h"
+        },
+        {
+          "id": 702,
+          "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=700&fit=crop",
+          "timestamp": "4h"
+        },
+        {
+          "id": 703,
+          "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=700&fit=crop",
+          "timestamp": "6h"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "username": "ryan_patel",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face",
+      "stories": [
+        {
+          "id": 801,
+          "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=700&fit=crop",
+          "timestamp": "30m"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "username": "maya_singh",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
+      "stories": [
+        {
+          "id": 901,
+          "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=700&fit=crop",
+          "timestamp": "45m"
+        },
+        {
+          "id": 902,
+          "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=700&fit=crop",
+          "timestamp": "2h"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "username": "james_wilson",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&crop=face",
+      "stories": [
+        {
+          "id": 1001,
+          "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=700&fit=crop",
+          "timestamp": "1h"
+        },
+        {
+          "id": 1002,
+          "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=700&fit=crop",
+          "timestamp": "3h"
+        },
+        {
+          "id": 1003,
+          "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=700&fit=crop",
+          "timestamp": "5h"
+        },
+        {
+          "id": 1004,
+          "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=700&fit=crop",
+          "timestamp": "7h"
+        }
+      ]
+    }
+  ]

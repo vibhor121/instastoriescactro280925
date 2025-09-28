@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Test</title>
+    <style>
+        img { width: 100px; height: 100px; margin: 10px; border: 1px solid #ccc; }
+        .error { border-color: red; }
+    </style>
+</head>
+<body>
+    <h1>Image Loading Test</h1>
+    
+    <h2>Avatar Images (Unsplash)</h2>
+    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face" onerror="this.classList.add('error')" />
+    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face" onerror="this.classList.add('error')" />
+    
+    <h2>Story Images (Unsplash)</h2>
+    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=700&fit=crop&crop=center" onerror="this.classList.add('error')" />
+    <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=700&fit=crop&crop=center" onerror="this.classList.add('error')" />
+    
+    <h2>RandomUser Images</h2>
+    <img src="https://randomuser.me/api/portraits/men/31.jpg" onerror="this.classList.add('error')" />
+    <img src="https://randomuser.me/api/portraits/women/44.jpg" onerror="this.classList.add('error')" />
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const images = document.querySelectorAll('img');
+            let loaded = 0;
+            let failed = 0;
+            
+            images.forEach(img => {
+                img.onload = () => {
+                    loaded++;
+                    console.log('Loaded:', img.src);
+                    updateStats();
+                };
+                img.onerror = () => {
+                    failed++;
+                    console.error('Failed to load:', img.src);
+                    updateStats();
+                };
+            });
+            
+            function updateStats() {
+                document.title = `Images: ${loaded} loaded, ${failed} failed`;
+            }
+        });
+    </script>
+</body>
+</html>
